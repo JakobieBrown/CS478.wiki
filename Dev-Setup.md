@@ -6,7 +6,7 @@
 * Build Tools: Unity Build Tools (for WebGL)
 
 ## Backend (Server-Side)
-* Runtime Environment: .NET 10
+* Runtime Environment: .NET 9
 * Web Framework: ASP.NET MVC
 * Authentication & Authorization: ASP.NET Identity
 * Data Validation: Data Annotations (within Entity Framework)
