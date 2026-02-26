@@ -2,7 +2,7 @@ Release Plan
 
 PHASE 1 - Core Gameplay & Multiplayer
 
-Release 1 - Core Game
+Core Game
    - Features
 	- Player movement & physics
 	- Basic level w/ obstacles
@@ -12,7 +12,7 @@ Release 1 - Core Game
    - Deliverable:
 	- Playable local racing demo
 
-Release 2- Multiplayer integration
+Multiplayer integration
    - Features:
 	- Multiplayer Lobby
 	- Player synchronization
@@ -25,7 +25,7 @@ Release 2- Multiplayer integration
 
 PHASE 2 - Backend & Competitive Features
 
-Release 3 - Accounts & Data Management
+Accounts & Data Management
    - Features
 	- User registration/login
 	- Database schema implementation
@@ -34,7 +34,7 @@ Release 3 - Accounts & Data Management
    - Deliverable:
 	- Users can log in and save race history
 
-Release 4 - Competitive Systems
+Competitive Systems
    - Features:
 	- Elo rating system
 	- Global leaderboard
