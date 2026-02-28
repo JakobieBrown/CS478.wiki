@@ -1,1 +1,3 @@
-![Homepage UI](https://github.com/user-attachments/assets/2c4205fe-9af4-40f0-9154-79e047492410)
+
+<img width="1029" height="475" alt="image" src="https://github.com/user-attachments/assets/2652a711-b3ba-4a3f-8e05-e86fd909f434" />
+
