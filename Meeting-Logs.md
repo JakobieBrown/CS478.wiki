@@ -11,3 +11,24 @@ Discussed the project proposal, assessing technological needs and limitations.
 Project proposal
 ### - What do you plan to do next?
 Creating slides and preparing for project proposal presentation
+
+
+### Meeting Date
+Feb 2
+
+### Duration
+20 minutes
+
+### Absent
+Logan Titzer
+
+## Meeting Summary
+
+### - What have you done?
+Discussed the presentation and next steps
+
+### - What are you working on?
+Finished setting up the project set up slide
+
+### - What do you plan to do next?
+Begin project with a blank ASP.NET MVC project
