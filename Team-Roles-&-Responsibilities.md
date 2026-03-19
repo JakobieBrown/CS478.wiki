@@ -1,6 +1,6 @@
 Team Roles and Responsibilities
 
-Person 1: Game Systems & Multiplayer Lead
+Jakobie Brown: Game Systems & Multiplayer Lead
    - Core player movement & physics
    - Collision detection
    - Obstacles & level design
@@ -15,7 +15,7 @@ Person 1: Game Systems & Multiplayer Lead
 	- Powerup integration
 	- Stable, synced gameplay
 
-Person 2: Backend & Database Lead
+Kaden Goodrid: Backend & Database Lead
    - Account creation & login system
    - Database schema design
    - Elo rating system
@@ -28,7 +28,7 @@ Person 2: Backend & Database Lead
 	- Elo calculation service
 	- Database (Users, Matches, Results)
 
-Person 3: UI, Dev Ops & Integration Lead
+Logan Titzer: UI, Dev Ops & Integration Lead
    - UI screens (Login, register, profile, leaderboards)
    - Frontend-backend integration
    - Matchmaking queue integration
