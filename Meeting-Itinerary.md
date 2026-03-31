@@ -20,8 +20,8 @@
 
 # March 31, 2026. 12:30PM
 ## Preparing for Thursday's demonstration
-* Look over Assignment document and discuss requirements
-* Discuss planned features and our roles and responsibilities for implementing them.
+* Look over Assignment document and discuss requirements, presentation plan, and responsibilities. 
+* Discuss planned features and roles and responsibilities for implementing them.
 ## Features
 * Solo Play level selection (Selecting 1 of 3 scenes and providing data to the scene to set the finish line)
 * Gameplay flow (wait for timer before allowing control of character, finish the level after reaching the finish line)
