@@ -26,5 +26,6 @@
 * Solo Play level selection (Selecting 1 of 3 scenes and providing data to the scene to set the finish line)
 * Gameplay flow (wait for timer before allowing control of character, finish the level after reaching the finish line)
 * Race Timer UI
+* Background Music - Jakobie has original tracks produced by Woolly Jammoth for this game.
 ## Unity development discussion
 * Ensure everyone is capable of using Multiplayer Mode. 
