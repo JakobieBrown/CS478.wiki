@@ -18,7 +18,7 @@
 * Ensure everyone is capable of using Multiplayer Mode. 
 
 
-# March 13, 2026. 12:30PM
+# March 31, 2026. 12:30PM
 ## Preparing for Thursday's demonstration
 * Look over Assignment document and discuss requirements
 * Discuss planned features and our roles and responsibilities for implementing them.
